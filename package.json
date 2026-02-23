@@ -1,0 +1,16 @@
+{
+  "name": "tmux",
+  "version": "1.0.0",
+  "description": "Remote-control tmux sessions for interactive CLIs by sending keystrokes and scraping pane output.",
+  "author": "OpenClaw Team",
+  "license": "MIT",
+  "created": "2026-02-23T11:46:00.732941",
+  "type": "system-skill",
+  "files": [
+    "SKILL.md",
+    "scripts/wait-for-text.sh",
+    "scripts/find-sessions.sh"
+  ],
+  "file_count": 3,
+  "source": "OpenClaw Official"
+}
